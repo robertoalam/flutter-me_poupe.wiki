@@ -1,0 +1,1 @@
+- Para exibir a opção de adicionar cartões é necessário **PRIMEIRAMENT**E selecionar a instituição financeira.
